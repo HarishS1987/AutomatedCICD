@@ -1,0 +1,30 @@
+-------------------------------------------------------------------------------
+Test set: cucumber.TestNGTestRunner
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 34.44 s <<< FAILURE! -- in cucumber.TestNGTestRunner
+cucumber.TestNGTestRunner.runScenario["Title of you scenario outline", "Error validation"](1) -- Time elapsed: 7.583 s <<< FAILURE!
+io.cucumber.testng.UndefinedStepException: 
+The step '"Incorrect email or password." message is displayed.' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then("{string} message is displayed.")
+public void message_is_displayed(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽."Incorrect email or password." message is displayed.(file:///C:/Users/haris/eclipse-workspace/SeleniumFrameworkDesign/src/test/java/cucumber/ErrorValidations.feature:12)
+
+cucumber.TestNGTestRunner.runScenario["Positive Test of Submitting the order", "Purchase the order from Ecommerce Website"](2) -- Time elapsed: 24.27 s <<< FAILURE!
+io.cucumber.testng.UndefinedStepException: 
+The step '"THANKYOU FOR THE ORDER." message is displayed on ConfirmationPage.' is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then("{string} message is displayed on ConfirmationPage.")
+public void message_is_displayed_on_confirmation_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽."THANKYOU FOR THE ORDER." message is displayed on ConfirmationPage.(file:///C:/Users/haris/eclipse-workspace/SeleniumFrameworkDesign/src/test/java/cucumber/SubmitOrder.feature:16)
+

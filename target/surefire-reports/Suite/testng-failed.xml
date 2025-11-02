@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="HarishAutomation.TestComponents.Listeners"/>
+  </listeners>
+  <test thread-count="5" name="Submit Order Test(failed)" verbose="0">
+    <classes>
+      <class name="HarishAutomation.StandAloneTest">
+        <methods>
+          <include name="submitOrder" invocation-numbers="0 1"/>
+          <include name="tearDown"/>
+          <include name="launchApplication"/>
+          <include name="OrderHistoryTest"/>
+        </methods>
+      </class> <!-- HarishAutomation.StandAloneTest -->
+    </classes>
+  </test> <!-- Submit Order Test(failed) -->
+  <test thread-count="5" name="Error Validation Test(failed)" verbose="0">
+    <classes>
+      <class name="HarishAutomation.ErrorValidationsTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="ProductErrorValidation"/>
+          <include name="launchApplication"/>
+          <include name="LoginErrorValidation"/>
+        </methods>
+      </class> <!-- HarishAutomation.ErrorValidationsTest -->
+    </classes>
+  </test> <!-- Error Validation Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
